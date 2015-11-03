@@ -6,4 +6,4 @@ The MPPG #5 Profile Comparison Tool is a simple but powerful profile comparison 
 * [About the MPPG #5 Profile Comparison Tool](About the MPPG 5 Profile Comparison Tool)
 
 ![Figure 1.1: The MPPG #5 Profile Comparison Tool Interface](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/1_GUI_Image.png)
-<br>Figure 1.1: The MPPG #5 Profile Comparison Tool Interface
+<br>_Figure 1.1: The MPPG #5 Profile Comparison Tool Interface_
