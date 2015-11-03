@@ -57,7 +57,7 @@ The gamma analysis criteria may be specified in the “Gamma Analysis Options”
   * Global: The dose difference percentage will be calculated relative to the maximum measured dose in the profile.
   * Local: The dose difference percentage will be calculated relative to the local measured dose value.
 * Use Threshold?: Checking this box enables the use of a threshold below which measured data points will be excluded from the gamma analysis
-  * Threshold Value Box (%): If "Use Threshold?" is checked, the threshold value box will become enabled and allow the user to enter a percentage value. If a measured dose point in the profile less less than this percentage of the normalization dose, then it is not included in the gamma analysis.
+  * Threshold Value Box (%): If "Use Threshold?" is checked, the threshold value box will become enabled and allow the user to enter a percentage value. If a measured dose point in the profile is less than the threshold percentage of the normalization dose, then the point will not included in the gamma analysis. 
 
 ![Figure 4.6: Gamma Analysis Options box](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_6.png)
 <br>Figure 4.6: Gamma Analysis Options box
