@@ -35,22 +35,22 @@ The MPPG #5 Profile Comparison Tool will automatically determine the DICOM offse
   * For Pinnacle3: The DICOM-RT PLAN and DICOM-RT STRUCT will need to be exported with the DICOM-RT DOSE files.
 
 ![Figure 3.1: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an AP field](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/3_1.png)
-<br>Figure 3.1: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an AP field
+<br>_Figure 3.1: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an AP field_
 
 ![Figure 3.2: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an oblique field](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/3_2.png)
-<br>Figure 3.2: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an oblique field
+<br>_Figure 3.2: Setting the scanning tank origin using a Reference Point called “ORIGIN” for an oblique field_
 
 ## Manually Enter DICOM Offset
 
-The DICOM offset may be entered manually into the MPPG #5 Profile Comparison Tool. How to enter it in the tool is discussed in Section 4.B and 4.C. The DICOM offset can be found in the treatment planning system:
+The DICOM offset may be entered manually into the MPPG #5 Profile Comparison Tool. How to enter it in the tool is discussed in [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG 5 Profile Comparison Tool). The DICOM offset can be found in the treatment planning system:
 * Varian Eclipse: Move the User Origin to the location of the scanning tank origin. Right click “User Origin” and select “Set User Origin…”. The DICOM offset can be read from the Set User Origin window (Figure 3.3). 
 * Pinnacle3: Create a “Point of Interest” and move this point to the location of the scanning tank origin. The DICOM offset can be read under “DICOM Coordinates” in the “Points” window (Figure 3.4). The coordinates may be given in millimeters and will need to be converted to centimeters before entering them in the MPPG #5 Profile Comparison Tool. 
 
 ![Figure 3.3: The DICOM offset in Varian Eclipse](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/3_3.png)
-<br>Figure 3.3: The DICOM offset in Varian Eclipse
+<br>_Figure 3.3: The DICOM offset in Varian Eclipse_
 
 ![Figure 3.4: The DICOM offset in Pinnacle3](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/3_4.png)
-<br>Figure 3.4: The DICOM offset in Pinnacle3
+<br>_Figure 3.4: The DICOM offset in Pinnacle3_
 
 # Setting the Dose Grid
 * The dose grid must be large enough to encompass all of the scans. If it is smaller than the scans, the MPPG #5 Profile Comparison Tool will still perform an analysis on a truncated dataset, but will give a warning to the user. 
