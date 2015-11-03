@@ -20,13 +20,5 @@ The tool also accepts scanning data in the proprietary ASCII export format used 
 * The MPPG #5 Profile Comparison Tool performs comparisons between measured and calculated data using a combination of one exported measurement file and one DICOM-RT DOSE file at a time. We recommend that each measurement file and DICOM-RT DOSE file contain data corresponding to a single beam. For the measured data export, all the inline, crossline, depth dose and diagonal profiles from a single beam can be exported into a single file.
 * Make note of the scanning tank origin [the (0, 0, 0) location] used by your scanning system. This location will need to be reproduced in the treatment planning system.
 
-<center>
 ![Figure 2.1: Coordinate system used for measured data (courtesy of OmniPro-Accept User's Guide Version 7.1a, IBA Dosimetry](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/2_Coordinates.png)
 <br>Figure 2.1: Coordinate system used for measured data (courtesy of OmniPro-Accept User's Guide Version 7.1a, IBA Dosimetry
-</center>
-
-### Links
-* [Home](Home)
-* [Treatment Planning System Calculations](Treatment Planning System Calculations)
-* [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG 5 Profile Comparison Tool)
-* [About the MPPG #5 Profile Comparison Tool](About the MPPG 5 Profile Comparison Tool)
