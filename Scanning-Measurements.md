@@ -21,6 +21,6 @@ The tool also accepts scanning data in the proprietary ASCII export format used 
 * Make note of the scanning tank origin [the (0, 0, 0) location] used by your scanning system. This location will need to be reproduced in the treatment planning system.
 
 <center>
-![Figure 2.1: Coordinate system used for measured data (courtesy of OmniPro-Accept User's Guide Version 7.1a, IBA Dosimetry](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/1_GUI_Image.png)
+![Figure 2.1: Coordinate system used for measured data (courtesy of OmniPro-Accept User's Guide Version 7.1a, IBA Dosimetry](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/2_Coordinates.png)
 <br>Figure 2.1: Coordinate system used for measured data (courtesy of OmniPro-Accept User's Guide Version 7.1a, IBA Dosimetry
 </center>
