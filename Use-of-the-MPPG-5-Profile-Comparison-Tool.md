@@ -3,7 +3,7 @@ To load measured scans, click the “Get Measured Dose File” button. The “Se
 After a brief loading period, the text next to “Measurement File” and “Measurement Status” will change. The “Measurement File” line will display the measured dose filename. The “Measurement Status” will summarize the contents of the measured dose file (Figure 4.1).
 
 ![Figure 4.1: The main window after loading measured data](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_1.png)
-<br>Figure 4.1: The main window after loading measured data
+<br>_Figure 4.1: The main window after loading measured data_
 
 # Loading Calculation Data
 
@@ -13,12 +13,12 @@ After a brief loading period, the text next to “DICOM-RT DOSE File” and “D
 
 ![Figure 4.2: The main window after loading a DICOM-RT DOSE file. The DICOM offset was automatically determined.
 ](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_2.png)
-<br>Figure 4.2: The main window after loading a DICOM-RT DOSE file. The DICOM offset was automatically determined.
+<br>_Figure 4.2: The main window after loading a DICOM-RT DOSE file. The DICOM offset was automatically determined._
 
 The MPPG #5 Profile Comparison Tool will attempt to determine the DICOM Offset automatically using other files in the same directory. If the required files are in the same directory and point called “ORIGIN” was created in the TPS, the offset will be extracted from these files automatically. If not, the “Enter DICOM Offset…” box will appear and allow you to enter the DICOM offset manually (Figure 4.3).
 
 ![Figure 4.3: The “Enter DICOM Offset…” Window](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_3.png)
-<br>Figure 4.3: The “Enter DICOM Offset…” Window
+<br>_Figure 4.3: The “Enter DICOM Offset…” Window_
 
 # Edit the DICOM Offset
 If you wish to change the DICOM offset after the DICOM-RT DOSE file has been loaded, click the “Edit DICOM Offset…” button. The “Enter DICOM Offset…” box will appear and allow you to enter the DICOM offset manually. 
@@ -27,7 +27,7 @@ If you wish to change the DICOM offset after the DICOM-RT DOSE file has been loa
 To compare the measured profiles to the calculated data in the DICOM-RT DOSE file, click the “Run” button (Figure 4.4).
 
 ![Figure 4.4: The “Run” button](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_4.png)
-<br>Figure 4.4: The “Run” button
+<br>_Figure 4.4: The “Run” button_
 
 # Depth-Dose and Profile Normalization Options
 There are a number of profile normalization options available. Normalization options may be set separately for depth dose profiles and inline/crossline profiles (Figure 4.5).
@@ -46,7 +46,7 @@ For diagonal profiles:
 * If there is no change in depth, the diagonal profile will use the crossline profile options.
 
 ![Figure 4.5: The Depth-Dose and Profile Normalization Options box](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_5.png)
-<br>Figure 4.5: The Depth-Dose and Profile Normalization Options box
+<br>_Figure 4.5: The Depth-Dose and Profile Normalization Options box_
 
 # Gamma Analysis Options
 The gamma analysis criteria may be specified in the “Gamma Analysis Options” box. (Figure 4.6).
@@ -60,7 +60,7 @@ The gamma analysis criteria may be specified in the “Gamma Analysis Options”
   * Threshold Value Box (%): If "Use Threshold?" is checked, the threshold value box will become enabled and allow the user to enter a percentage value. If a measured dose point in the profile is less than the threshold percentage of the normalization dose, then the point will not included in the gamma analysis. 
 
 ![Figure 4.6: Gamma Analysis Options box](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_6.png)
-<br>Figure 4.6: Gamma Analysis Options box
+<br>_Figure 4.6: Gamma Analysis Options box_
 
 # Output Options
 The program produces two kinds of output. They may be turned on and off in the “Output Options” box (Figure 4.7).
@@ -69,4 +69,4 @@ The program produces two kinds of output. They may be turned on and off in the �
 * Create PDF: Figures will be created for each profile analyzed and saved as a PostScript file. The user may convert this to a PDF. The figures contain a comparison of the measured and calculated profiles. They also show the gamma analysis value across the profile. 
 
 ![Figure 4.7: Output Options box](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/4_7.png)
-<br>Figure 4.7: Output Options box
+<br>_Figure 4.7: Output Options box_
