@@ -2,8 +2,8 @@ The MPPG #5 Profile Comparison Tool is a simple but powerful profile comparison 
 
 * [Scanning Measurements](Scanning Measurements)
 * [Treatment Planning System Calculations](Treatment Planning System Calculations)
-* [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG #5 Profile Comparison Tool)
-* [About the MPPG #5 Profile Comparison Tool](About the MPPG #5 Profile Comparison Tool)
+* [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG 5 Profile Comparison Tool)
+* [About the MPPG #5 Profile Comparison Tool](About the MPPG 5 Profile Comparison Tool)
 
 ![Figure 1.1: The MPPG #5 Profile Comparison Tool Interface](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/1_GUI_Image.png)
 <br>Figure 1.1: The MPPG #5 Profile Comparison Tool Interface
