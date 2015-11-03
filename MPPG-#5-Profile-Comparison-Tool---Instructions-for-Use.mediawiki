@@ -61,7 +61,7 @@ The DICOM offset is defined as the shifts in X (left-right), Y (anterior-posteri
 <u>Automatically Detect DICOM Offset</u>
 
 The MPPG #5 Profile Comparison Tool will automatically determine the DICOM offset if a Point of Interest (Pinnacle3) or a Reference Point (Varian Eclipse) is created for the scanning tank origin in the treatment planning system.
- 
+
 # Create a Point of Interest/Reference Point in your treatment planning system called “ORIGIN” (all caps).
 # Move this point to the location of the scanning tank origin. See Figure 3.1 and 3.2 for two examples.
 # When exporting the dose distribution, additional files will need to be exported:
@@ -78,11 +78,10 @@ The MPPG #5 Profile Comparison Tool will automatically determine the DICOM offse
 
 The DICOM offset may be entered manually into the MPPG #5 Profile Comparison Tool. How to enter it in the tool is discussed in Section 4.B and 4.C. The DICOM offset can be found in the treatment planning system:
 * Varian Eclipse: Move the User Origin to the location of the scanning tank origin. Right click “User Origin” and select “Set User Origin…”. The DICOM offset can be read from the Set User Origin window (Figure 3.3). 
+* Pinnacle3: Create a “Point of Interest” and move this point to the location of the scanning tank origin. The DICOM offset can be read under “DICOM Coordinates” in the “Points” window (Figure 3.4). The coordinates may be given in millimeters and will need to be converted to centimeters before entering them in the MPPG #5 Profile Comparison Tool. 
 
 [[https://raw.githubusercontent.com/Open-Source-Medical-Devices/MPPG/master/wiki-images/3_3.png|Figure 3.3: The DICOM offset in Varian Eclipse]]
 <br>Figure 3.3: The DICOM offset in Varian Eclipse
-
-* Pinnacle3: Create a “Point of Interest” and move this point to the location of the scanning tank origin. The DICOM offset can be read under “DICOM Coordinates” in the “Points” window (Figure 3.4). The coordinates may be given in millimeters and will need to be converted to centimeters before entering them in the MPPG #5 Profile Comparison Tool. 
 
 [[https://raw.githubusercontent.com/Open-Source-Medical-Devices/MPPG/master/wiki-images/3_4.png|Figure 3.4: The DICOM offset in Pinnacle3]]
 <br>Figure 3.4: The DICOM offset in Pinnacle3
