@@ -42,7 +42,7 @@ The MPPG #5 Profile Comparison Tool will automatically determine the DICOM offse
 
 ## Manually Enter DICOM Offset
 
-The DICOM offset may be entered manually into the MPPG #5 Profile Comparison Tool. How to enter it in the tool is discussed in [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG 5 Profile Comparison Tool). The DICOM offset can be found in the treatment planning system:
+The DICOM offset may be entered manually into the MPPG #5 Profile Comparison Tool. How to enter it in the tool is discussed in [Use of the MPPG #5 Profile Comparison Tool](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/Use-of-the-MPPG-5-Profile-Comparison-Tool). The DICOM offset can be found in the treatment planning system:
 * Varian Eclipse: Move the User Origin to the location of the scanning tank origin. Right click “User Origin” and select “Set User Origin…”. The DICOM offset can be read from the Set User Origin window (Figure 3.3). 
 * Pinnacle3: Create a “Point of Interest” and move this point to the location of the scanning tank origin. The DICOM offset can be read under “DICOM Coordinates” in the “Points” window (Figure 3.4). The coordinates may be given in millimeters and will need to be converted to centimeters before entering them in the MPPG #5 Profile Comparison Tool. 
 
