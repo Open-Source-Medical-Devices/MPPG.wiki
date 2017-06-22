@@ -1,5 +1,5 @@
 * [Home](Home)
 * [Scanning Measurements](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/Scanning-Measurements)
 * [Treatment Planning System Calculations](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/Treatment-Planning-System-Calculations)
-* [Use of the MPPG #5 Profile Comparison Tool](Use of the MPPG 5 Profile Comparison Tool)
+* [Use of the MPPG #5 Profile Comparison Tool](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/Use-of-the-MPPG-5-Profile-Comparison-Tool)
 * [About the MPPG #5 Profile Comparison Tool](About the MPPG 5 Profile Comparison Tool)
