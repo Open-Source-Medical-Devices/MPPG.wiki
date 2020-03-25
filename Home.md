@@ -5,5 +5,21 @@ The MPPG #5 Profile Comparison Tool is a simple but powerful profile comparison 
 * [Use of the MPPG #5 Profile Comparison Tool](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/Use-of-the-MPPG-5-Profile-Comparison-Tool)
 * [About the MPPG #5 Profile Comparison Tool](https://github.com/Open-Source-Medical-Devices/MPPG/wiki/About-the-MPPG-5-Profile-Comparison-Tool)
 
+Copyright (C) 2017 Dustin Jacqmin, Jeremy Bredfeldt
+
+# License
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
 ![Figure 1.1: The MPPG #5 Profile Comparison Tool Interface](https://github.com/Open-Source-Medical-Devices/MPPG/blob/master/wiki-images/1_GUI_Image.png)
 <br>_Figure 1.1: The MPPG #5 Profile Comparison Tool Interface_
